@@ -1,0 +1,180 @@
+<%- include('partials/header', {pageTitle: 'Site Settings'}) %>
+
+<div class="admin-page">
+  <div class="admin-page__header">
+    <h1 class="admin-page__title">Site Settings</h1>
+  </div>
+
+  <% if(msg) { %>
+    <div class="admin-alert admin-alert--success"><%= msg %></div>
+  <% } %>
+
+  <!-- Settings Tabs -->
+  <div class="settings-tabs">
+    <button class="settings-tab settings-tab--active" data-tab="general">General</button>
+    <button class="settings-tab" data-tab="homepage">Homepage</button>
+    <button class="settings-tab" data-tab="team">Team</button>
+    <button class="settings-tab" data-tab="contact">Contact & Social</button>
+  </div>
+
+  <form action="/x-admin/settings" method="POST" class="admin-form-main" enctype="multipart/form-data">
+
+    <!-- General Tab -->
+    <div class="settings-panel settings-panel--active" id="tab-general">
+      <div class="admin-form-section">
+        <h2 class="admin-form-section__title">Brand</h2>
+        <div class="admin-form-grid">
+          <div class="admin-form__group">
+            <label>Firm Name</label>
+            <input type="text" name="firmName" value="<%= settings.firmName %>" required>
+          </div>
+          <div class="admin-form__group">
+            <label>Tagline</label>
+            <input type="text" name="tagline" value="<%= settings.tagline %>">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Homepage Tab -->
+    <div class="settings-panel" id="tab-homepage">
+      <div class="admin-form-section">
+        <h2 class="admin-form-section__title">Hero</h2>
+        <div class="admin-form__group">
+          <label>Background Video <span class="admin-form__hint">(upload mp4/webm — max 200 MB — leave blank to keep existing)</span></label>
+          <% if(settings.heroVideoPath) { %>
+            <div class="admin-video-preview">
+              <video src="<%= settings.heroVideoPath %>" class="admin-video-thumb" muted playsinline preload="metadata"></video>
+              <div class="admin-video-info">
+                <span class="admin-video-name"><%= settings.heroVideoPath.split('/').pop() %></span>
+                <label class="admin-video-clear">
+                  <input type="checkbox" name="clearVideo" value="yes"> Remove video
+                </label>
+              </div>
+            </div>
+          <% } else { %>
+            <p class="admin-form__hint" style="margin-bottom:10px;font-size:12px;color:#aaa;">No video set — hero will use featured project image.</p>
+          <% } %>
+          <input type="file" name="heroVideo" accept="video/mp4,video/webm,video/*" class="admin-file-input">
+        </div>
+        <div class="admin-form__group">
+          <label>Hero Heading</label>
+          <input type="text" name="heroHeading" value="<%= settings.heroHeading %>">
+        </div>
+        <div class="admin-form__group">
+          <label>Hero Subtext</label>
+          <textarea name="heroSubtext" rows="3"><%= settings.heroSubtext %></textarea>
+        </div>
+      </div>
+      <div class="admin-form-section">
+        <h2 class="admin-form-section__title">About</h2>
+        <div class="admin-form__group">
+          <label>About Text</label>
+          <textarea name="aboutText" rows="4"><%= settings.aboutText %></textarea>
+        </div>
+      </div>
+    </div>
+
+    <!-- Team Tab -->
+    <div class="settings-panel" id="tab-team">
+      <div class="admin-form-section">
+        <h2 class="admin-form-section__title">Team Members <span class="admin-form__hint">(shown on homepage — max 2 featured)</span></h2>
+        <% const members = settings.teamMembers || [{name:'',role:'',bio:'',image:'',instagram:'',linkedin:''},{name:'',role:'',bio:'',image:'',instagram:'',linkedin:''}]; %>
+        <% [0,1].forEach(idx => { const m = members[idx] || {name:'',role:'',bio:'',image:'',instagram:'',linkedin:''}; %>
+        <div class="admin-team-member">
+          <h3 class="admin-team-member__num">Member <%= idx + 1 %> <% if(idx===0){%><span class="admin-form__hint">— Founder / CEO</span><%}else{%><span class="admin-form__hint">— Co-Founder</span><%}%></h3>
+          <div class="admin-form-grid">
+            <div class="admin-form__group">
+              <label>Full Name</label>
+              <input type="text" name="teamName_<%= idx %>" value="<%= m.name %>">
+            </div>
+            <div class="admin-form__group">
+              <label>Role / Title</label>
+              <input type="text" name="teamRole_<%= idx %>" value="<%= m.role %>">
+            </div>
+          </div>
+          <div class="admin-form__group">
+            <label>Bio</label>
+            <textarea name="teamBio_<%= idx %>" rows="3"><%= m.bio %></textarea>
+          </div>
+          <div class="admin-form__group">
+            <label>Photo <span class="admin-form__hint">(upload image — leave blank to keep existing / show initials)</span></label>
+            <% if(m.image && m.image !== '') { %>
+              <div class="admin-team-photo-preview">
+                <img src="<%= m.image %>" alt="<%= m.name %>" style="width:60px;height:60px;object-fit:cover;border-radius:50%;margin-bottom:8px;">
+              </div>
+            <% } %>
+            <input type="file" name="teamPhoto_<%= idx %>" accept="image/*" class="admin-file-input">
+            <input type="hidden" name="teamImage_<%= idx %>" value="<%= m.image %>">
+          </div>
+          <div class="admin-form-grid">
+            <div class="admin-form__group">
+              <label>Instagram URL</label>
+              <input type="url" name="teamInstagram_<%= idx %>" value="<%= m.instagram || '' %>" placeholder="https://instagram.com/...">
+            </div>
+            <div class="admin-form__group">
+              <label>LinkedIn URL</label>
+              <input type="url" name="teamLinkedin_<%= idx %>" value="<%= m.linkedin || '' %>" placeholder="https://linkedin.com/in/...">
+            </div>
+          </div>
+        </div>
+        <% }) %>
+      </div>
+    </div>
+
+    <!-- Contact Tab -->
+    <div class="settings-panel" id="tab-contact">
+      <div class="admin-form-section">
+        <h2 class="admin-form-section__title">Contact Information</h2>
+        <div class="admin-form-grid">
+          <div class="admin-form__group">
+            <label>Email</label>
+            <input type="email" name="contactEmail" value="<%= settings.contactEmail %>">
+          </div>
+          <div class="admin-form__group">
+            <label>Phone</label>
+            <input type="text" name="contactPhone" value="<%= settings.contactPhone %>">
+          </div>
+          <div class="admin-form__group">
+            <label>Address / City</label>
+            <input type="text" name="contactAddress" value="<%= settings.contactAddress %>">
+          </div>
+        </div>
+      </div>
+      <div class="admin-form-section">
+        <h2 class="admin-form-section__title">Social Links</h2>
+        <div class="admin-form-grid">
+          <div class="admin-form__group">
+            <label>Instagram URL <span class="admin-form__hint">(firm account)</span></label>
+            <input type="url" name="instagram" value="<%= settings.instagram %>" placeholder="https://instagram.com/...">
+          </div>
+          <div class="admin-form__group">
+            <label>Behance URL</label>
+            <input type="url" name="behance" value="<%= settings.behance %>" placeholder="https://behance.net/...">
+          </div>
+          <div class="admin-form__group">
+            <label>LinkedIn URL <span class="admin-form__hint">(firm page)</span></label>
+            <input type="url" name="linkedinFirm" value="<%= settings.linkedinFirm || '' %>" placeholder="https://linkedin.com/company/...">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="admin-form__actions">
+      <button type="submit" class="admin-btn admin-btn--primary admin-btn--lg">Save All Settings</button>
+    </div>
+  </form>
+</div>
+
+<script>
+document.querySelectorAll('.settings-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.settings-tab').forEach(t => t.classList.remove('settings-tab--active'));
+    document.querySelectorAll('.settings-panel').forEach(p => p.classList.remove('settings-panel--active'));
+    tab.classList.add('settings-tab--active');
+    document.getElementById('tab-' + tab.dataset.tab).classList.add('settings-panel--active');
+  });
+});
+</script>
+
+<%- include('partials/footer') %>

@@ -1,0 +1,496 @@
+{
+  "settings": {
+    "firmName": "INSIDE.",
+    "tagline": "Shaping Aesthetics",
+    "heroHeading": "Architecture That Defines Space",
+    "heroSubtext": "We believe architecture is the art of shaping human experience — every line, every form, every material chosen with purpose.",
+    "aboutText": "INSIDE. is a design-forward architecture and interior firm dedicated to creating spaces that inspire. Our work spans residential, commercial, and cultural projects, each crafted with precision and intention.",
+    "heroVideoPath": "/videos/hero-bg.mp4",
+    "contactEmail": "hello@insidearchitects.com",
+    "contactPhone": "+92 21 000 0000",
+    "contactAddress": "Karachi, Pakistan",
+    "instagram": "https://intagram/adeeba ",
+    "behance": "https://claude.ai/chat/720c10d2-96a2-4c62-9561-0526084a761a?onboarding=1",
+    "teamMembers": [
+      {
+        "name": "Ar. Hassaan Saleem",
+        "role": "Founder & Director",
+        "bio": "A visionary architect who has shaped INSIDE's identity through years of complex project experience — from commercial offices and industrial buildings to high-end private residences across Pakistan.",
+        "image": "",
+        "instagram": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Ar. Safia Saleem",
+        "role": "Lead Architect & Co-Founder",
+        "bio": "Lead architect bringing a sophisticated and thorough approach to design and technical development — ensuring every project achieves a truly unique outcome tailored to each client's vision.",
+        "image": "",
+        "instagram": "",
+        "linkedin": ""
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "1",
+      "title": "The Meridian Residence",
+      "category": "Residential",
+      "year": "2024",
+      "location": "Karachi, Pakistan",
+      "description": "A private residence that blurs the boundary between interior and exterior. Raw concrete meets warm timber in a dialogue of contrasting materials.",
+      "coverImage": "/uploads/1779261936746-274961546.jpg",
+      "images": [
+        "/uploads/1779261936747-401831874.jpg",
+        "/uploads/1779261936750-206195483.jpg",
+        "/uploads/1779261936752-618150329.jpg",
+        "/uploads/1779261936756-218478157.jpg"
+      ],
+      "featured": true
+    },
+    {
+      "id": "2",
+      "title": "Axis Commercial Tower",
+      "category": "Commercial",
+      "year": "2023",
+      "location": "Lahore, Pakistan",
+      "description": "A 22-floor tower defined by its faceted glass facade, creating dynamic reflections throughout the day.",
+      "coverImage": "/uploads/1779262006921-592377787.jpg",
+      "images": [
+        "/uploads/1779262006923-63924143.jpg",
+        "/uploads/1779262006926-54454391.jpg",
+        "/uploads/1779262006929-157102729.jpg",
+        "/uploads/1779262006930-690913031.jpg",
+        "/uploads/1779262006931-974572466.jpg",
+        "/uploads/1779262006933-986398543.jpg"
+      ],
+      "featured": true
+    },
+    {
+      "id": "3",
+      "title": "Void House",
+      "category": "Residential",
+      "year": "2023",
+      "location": "Islamabad, Pakistan",
+      "description": "Built around a central courtyard void, this home channels light into every room while maintaining total privacy.",
+      "coverImage": "",
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "4",
+      "title": "The Loom Studio",
+      "category": "Interior",
+      "year": "2022",
+      "location": "Karachi, Pakistan",
+      "description": "A fashion studio interior where textured walls, brass detailing, and curated lighting create an immersive brand experience.",
+      "coverImage": "",
+      "images": [],
+      "featured": true
+    },
+    {
+      "id": "5",
+      "title": "Horizon Cultural Centre",
+      "category": "Cultural",
+      "year": "2022",
+      "location": "Karachi, Pakistan",
+      "description": "A public cultural space with sweeping roof forms inspired by the coastal landscape.",
+      "coverImage": "",
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "6",
+      "title": "Archive Office",
+      "category": "Commercial",
+      "year": "2021",
+      "location": "Karachi, Pakistan",
+      "description": "A minimalist office environment designed to foster deep focus and creative collaboration.",
+      "coverImage": "",
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "7",
+      "title": "The Sienna Penthouse",
+      "category": "Residential",
+      "year": "2024",
+      "location": "Karachi, Pakistan",
+      "description": "A full-floor penthouse redesign anchored by a dramatic double-height living volume and bespoke Italian marble finishes.",
+      "coverImage": "",
+      "images": [],
+      "featured": true
+    },
+    {
+      "id": "8",
+      "title": "Parallax Pavilion",
+      "category": "Cultural",
+      "year": "2023",
+      "location": "Lahore, Pakistan",
+      "description": "A temporary pavilion for the Lahore Biennale that explores shifting perspectives through layered steel mesh screens.",
+      "coverImage": "",
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "9",
+      "title": "Ember Boutique Hotel",
+      "category": "Hospitality",
+      "year": "2023",
+      "location": "Islamabad, Pakistan",
+      "description": "An intimate 18-room boutique hotel conceived as a series of lantern-lit courtyards drawing from Mughal spatial traditions.",
+      "coverImage": "",
+      "images": [],
+      "featured": true
+    },
+    {
+      "id": "10",
+      "title": "Form + Function Gallery",
+      "category": "Cultural",
+      "year": "2022",
+      "location": "Karachi, Pakistan",
+      "description": "A contemporary art gallery with flexible exhibition walls and a dramatic skylit central hall.",
+      "coverImage": "",
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "11",
+      "title": "Crescent Spa & Wellness",
+      "category": "Interior",
+      "year": "2023",
+      "location": "Karachi, Pakistan",
+      "description": "A sanctuary of calm — terrazzo, warm limestone and indirect light guide guests through a choreographed wellness journey.",
+      "coverImage": "",
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "12",
+      "title": "The Slate Villa",
+      "category": "Residential",
+      "year": "2022",
+      "location": "Murree, Pakistan",
+      "description": "A hillside villa clad in dark local slate that dissolves into the forested landscape. Generous overhangs frame framed views of pine valleys.",
+      "coverImage": "",
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "13",
+      "title": "Cipher Headquarters",
+      "category": "Commercial",
+      "year": "2024",
+      "location": "Karachi, Pakistan",
+      "description": "A tech headquarters where exposed structure meets biophilic design — living walls, abundant daylight and acoustic timber baffles.",
+      "coverImage": "",
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "14",
+      "title": "Mangrove Community Centre",
+      "category": "Cultural",
+      "year": "2021",
+      "location": "Karachi, Pakistan",
+      "description": "A community hub in Karachi's coastal belt — elevated on pilotis, cross-ventilated naturally, and built using local artisans.",
+      "coverImage": "",
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "15",
+      "title": "Strata Apartment Tower",
+      "category": "Residential",
+      "year": "2023",
+      "location": "Lahore, Pakistan",
+      "description": "A 14-storey residential tower where each floor plate is subtly rotated, creating a spiralling facade and unique vistas per unit.",
+      "coverImage": "",
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "16",
+      "title": "The Pearl Restaurant",
+      "category": "Interior",
+      "year": "2024",
+      "location": "Karachi, Pakistan",
+      "description": "A fine dining interior inspired by the geometry of nacre — curved alabaster walls, mother-of-pearl inlays and candlelit intimacy.",
+      "coverImage": "",
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "17",
+      "title": "Nomad Retail Concept",
+      "category": "Interior",
+      "year": "2022",
+      "location": "Lahore, Pakistan",
+      "description": "A flagship fashion retail space with modular display systems that transform weekly, keeping the experience perpetually fresh.",
+      "coverImage": "",
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "18",
+      "title": "Basalt Weekend House",
+      "category": "Residential",
+      "year": "2021",
+      "location": "Nathia Gali, Pakistan",
+      "description": "A compact retreat hewn from dark basalt and pine — every space opens to the mountain ridge through floor-to-ceiling glazing.",
+      "coverImage": "",
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "19",
+      "title": "Nexus Mixed-Use Plaza",
+      "category": "Commercial",
+      "year": "2023",
+      "location": "Islamabad, Pakistan",
+      "description": "A mixed-use development weaving retail, co-working and residential above a tree-lined public plaza.",
+      "coverImage": "",
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "20",
+      "title": "Latitudes Private Club",
+      "category": "Hospitality",
+      "year": "2024",
+      "location": "Karachi, Pakistan",
+      "description": "A members-only rooftop club where blackened steel, leather banquettes and panoramic harbour views define the atmosphere.",
+      "coverImage": "",
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "21",
+      "title": "The Walled Garden Residence",
+      "category": "Residential",
+      "year": "2022",
+      "location": "Lahore, Pakistan",
+      "description": "An inward-looking house organised around a lush walled garden — rooms arranged as a series of pavilions connected by water features.",
+      "coverImage": "",
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "22",
+      "title": "Prism Office Park",
+      "category": "Commercial",
+      "year": "2021",
+      "location": "Karachi, Pakistan",
+      "description": "Four low-rise office buildings arranged around a shared landscaped courtyard, encouraging interaction across tenants.",
+      "coverImage": "",
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "23",
+      "title": "Terracotta Learning Campus",
+      "category": "Cultural",
+      "year": "2023",
+      "location": "Karachi, Pakistan",
+      "description": "A school campus built from hand-made terracotta blocks — the material references local craft while providing passive cooling.",
+      "coverImage": "",
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "24",
+      "title": "Onyx Salon & Lounge",
+      "category": "Interior",
+      "year": "2024",
+      "location": "Karachi, Pakistan",
+      "description": "A luxury salon interior where black onyx slabs, mirrored ceilings and warm amber lighting create a theatrical self-care ritual.",
+      "coverImage": "",
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "25",
+      "title": "Cascade Waterfront Residences",
+      "category": "Residential",
+      "year": "2024",
+      "location": "Karachi, Pakistan",
+      "description": "A waterfront residential complex where balconies cascade like terraced gardens, each unit framing sea horizon views.",
+      "coverImage": "",
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "26",
+      "title": "Blueprint Creative Hub",
+      "category": "Commercial",
+      "year": "2022",
+      "location": "Karachi, Pakistan",
+      "description": "A creative industry co-working space built inside a converted textile mill — exposed brick, steel mezzanines and raw character.",
+      "coverImage": "",
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "27",
+      "title": "The Amber House",
+      "category": "Residential",
+      "year": "2021",
+      "location": "Islamabad, Pakistan",
+      "description": "A family home in Islamabad's F-7 sector — generous verandahs, hand-plastered walls and an amber-hued palette inspired by Pakistani handicraft.",
+      "coverImage": "",
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "28",
+      "title": "Zenith Tower Lobby",
+      "category": "Interior",
+      "year": "2023",
+      "location": "Karachi, Pakistan",
+      "description": "A corporate tower lobby redesigned as an urban living room — book-matched marble, bespoke seating and a monumental sculptural installation.",
+      "coverImage": "",
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "29",
+      "title": "Mesa Desert Retreat",
+      "category": "Hospitality",
+      "year": "2022",
+      "location": "Thar, Pakistan",
+      "description": "Six desert lodges inspired by indigenous Thari architecture — thick rammed-earth walls, thatched roofs and open-air bathing courts.",
+      "coverImage": "",
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "30",
+      "title": "Fold Housing Complex",
+      "category": "Residential",
+      "year": "2023",
+      "location": "Lahore, Pakistan",
+      "description": "An affordable housing complex where folded concrete façades reduce solar gain, lower energy costs and create a distinctive identity.",
+      "coverImage": "",
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "31",
+      "title": "Grain Bakery & Café",
+      "category": "Interior",
+      "year": "2024",
+      "location": "Karachi, Pakistan",
+      "description": "A neighbourhood bakery and café designed as an extension of the kitchen — raw linen, warm oak and the smell of fresh bread.",
+      "coverImage": "",
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "32",
+      "title": "The Observatory",
+      "category": "Cultural",
+      "year": "2024",
+      "location": "Karachi, Pakistan",
+      "description": "A science and astronomy centre — its geometric dome clad in perforated aluminium panels that project celestial patterns at dusk.",
+      "coverImage": "",
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "33",
+      "title": "Verdigris Estate",
+      "category": "Residential",
+      "year": "2022",
+      "location": "Lahore, Pakistan",
+      "description": "A large family estate where bronze-patinated screens filter light through every façade, casting ever-shifting shadow patterns within.",
+      "coverImage": "",
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "34",
+      "title": "Silk Route Museum",
+      "category": "Cultural",
+      "year": "2023",
+      "location": "Multan, Pakistan",
+      "description": "A heritage museum tracing the Silk Route — arched brick vaults reference Mughal tradition while housing a thoroughly contemporary exhibition.",
+      "coverImage": "",
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "35",
+      "title": "Anchor Marina Club",
+      "category": "Hospitality",
+      "year": "2024",
+      "location": "Karachi, Pakistan",
+      "description": "A waterfront marina clubhouse with sweeping teak decks, retractable glazing and a salt-bleached palette that honours its harbour setting.",
+      "coverImage": "",
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "36",
+      "title": "The Ink House",
+      "category": "Residential",
+      "year": "2024",
+      "location": "Karachi, Pakistan",
+      "description": "A dramatic all-dark residence — black brick, charcoal render and smoked oak interiors that recede into the landscape at dusk.",
+      "coverImage": "",
+      "images": [],
+      "featured": false
+    },
+    {
+      "id": "37",
+      "title": "Zenith Showroom",
+      "category": "Commercial",
+      "year": "2023",
+      "location": "Karachi, Pakistan",
+      "description": "A luxury automotive showroom where the car becomes sculpture — the interior stripped to absolute essentials, light and polished concrete.",
+      "coverImage": "",
+      "images": [],
+      "featured": false
+    }
+  ],
+  "messages": [
+    {
+      "id": "1779338817607",
+      "name": "adeeba nadeem",
+      "email": "adeebanadeem810@gmail.com",
+      "message": "azaz",
+      "date": "2026-05-21T04:46:57.607Z",
+      "read": false
+    },
+    {
+      "id": "1779277819196",
+      "name": "adeeba nadeem",
+      "email": "adeebanadeem98@gmail.com",
+      "message": "hello",
+      "date": "2026-05-20T11:50:19.196Z",
+      "read": false
+    },
+    {
+      "id": "1779275759394",
+      "name": "adeeba nadeem",
+      "email": "adeebanadeem810@gmail.comaa",
+      "message": "aaa",
+      "date": "2026-05-20T11:15:59.394Z",
+      "read": false
+    },
+    {
+      "id": "1779269548843",
+      "name": "AAAAAA",
+      "email": "adeebanadeem810@gmail.com",
+      "message": "AAAAAA",
+      "date": "2026-05-20T09:32:28.843Z",
+      "read": false
+    },
+    {
+      "id": "1779266660274",
+      "name": "adeeba nadeem",
+      "email": "adeebanadeem810@gmail.com",
+      "message": "aaaaaaaaa",
+      "date": "2026-05-20T08:44:20.274Z",
+      "read": false
+    }
+  ]
+}
